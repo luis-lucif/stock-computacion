@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0f172a;
+  --color-card: #1e293b;
+  --color-foreground: #f8fafc;
+  --color-primary: #8b5cf6;
+  --color-secondary: #06b6d4;
+  --color-muted: #64748b;
+  --color-border: #334155;
+  
+  /* Additional standard shadcn-like vars if needed, but keeping simple for now */
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
+
+/* Utilities that might be missing or relied upon */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
